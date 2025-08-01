@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="MySuite">
+    <!-- Define a suite for running tests -->
+
+    <test name="Test1">
+        <!-- Define a test that includes specific classes -->
+
+        <classes>
+            <class name="mn.my.pack.MVNLEarning"/>
+            mvn
+        </classes>
+    </test>
+
+
+
+</suite>
